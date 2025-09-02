@@ -1,0 +1,176 @@
+/* Global Styles with design improvements */
+
+/* CSS variables for easy theming */
+:root {
+  --primary: #2A61DB;
+  --primary-dark: #234A8A;
+  --secondary: #0B1D2B;
+  --tertiary: #142B47;
+  --text-light: #f0f0f0;
+  --card-bg: #142B47;
+  --card-shadow: rgba(0, 0, 0, 0.35);
+  --border-radius: 8px;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--secondary);
+  color: var(--text-light);
+  line-height: 1.5;
+}
+
+header {
+  background-color: var(--tertiary);
+  padding: 20px;
+  text-align: center;
+  color: var(--text-light);
+}
+
+nav {
+  margin: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+nav button {
+  margin: 8px;
+  padding: 12px 24px;
+  background-color: var(--primary);
+  color: var(--text-light);
+  border: none;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+nav button:hover {
+  background-color: var(--primary-dark);
+}
+
+main {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+section {
+  margin-bottom: 48px;
+}
+
+/* Hero section styling */
+.hero {
+  position: relative;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: var(--text-light);
+  background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('hero.png');
+  background-size: cover;
+  background-position: center;
+  border-radius: var(--border-radius);
+  margin-bottom: 40px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin: 0;
+}
+
+.hero p {
+  font-size: 20px;
+  margin: 16px 0;
+}
+
+.hero a.cta-button {
+  margin-top: 24px;
+}
+
+/* Card styling */
+.section-card {
+  background-color: var(--card-bg);
+  padding: 20px;
+  border-radius: var(--border-radius);
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px var(--card-shadow);
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+}
+
+/* CTA button and primary buttons */
+a.cta-button, button.primary {
+  display: inline-block;
+  padding: 12px 24px;
+  margin-top: 12px;
+  background-color: var(--primary);
+  color: var(--text-light);
+  text-decoration: none;
+  border: none;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+a.cta-button:hover, button.primary:hover {
+  background-color: var(--primary-dark);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+table th, table td {
+  border: 1px solid var(--primary);
+  padding: 10px;
+}
+
+table th {
+  background-color: var(--primary);
+  color: var(--text-light);
+}
+
+/* Zebra striping for tables */
+table tbody tr:nth-child(even) {
+  background-color: var(--secondary);
+}
+
+input[type="text"], input[type="email"], input[type="number"], input[type="date"], textarea, select {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  box-sizing: border-box;
+  background-color: var(--secondary);
+  border: 1px solid var(--primary);
+  border-radius: var(--border-radius);
+  color: var(--text-light);
+  font-size: 14px;
+}
+
+input[type="text"]:focus, input[type="email"]:focus, input[type="number"]:focus, input[type="date"]:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: var(--primary-dark);
+  box-shadow: 0 0 0 2px rgba(42, 97, 219, 0.3);
+}
+
+footer {
+  background-color: var(--tertiary);
+  color: var(--text-light);
+  text-align: center;
+  padding: 12px;
+  position: sticky;
+  bottom: 0;
+  width: 100%;
+  margin-top: 40px;
+}

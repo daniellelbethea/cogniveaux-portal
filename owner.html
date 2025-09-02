@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Owner Dashboard - Cogniveaux</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Owner Dashboard</h1>
+    <nav>
+      <button onclick="location.href='index.html'">Back to Portal</button>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Login to your Management System</h2>
+      <p>This is a placeholder for your login integration.</p>
+      <button class="primary">Login</button>
+    </section>
+    <section>
+      <h2>Customer Relationship Management (CRM)</h2>
+      <p>Manage your leads and contacts below.</p>
+      <form id="contactForm">
+        <label for="leadName">Lead Name:</label><br>
+        <input type="text" id="leadName" name="leadName"><br>
+        <label for="leadEmail">Lead Email:</label><br>
+        <input type="email" id="leadEmail" name="leadEmail"><br>
+        <label for="leadStatus">Status:</label><br>
+        <select id="leadStatus" name="leadStatus">
+          <option value="new">New</option>
+          <option value="qualified">Qualified</option>
+          <option value="won">Won</option>
+        </select><br>
+        <button class="primary" type="submit">Add Lead</button>
+      </form>
+      <table id="contactTable">
+        <thead>
+          <tr>
+            <th>Name</th><th>Email</th><th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+        </tbody>
+      </table>
+    </section>
+    <section>
+      <h2>Point of Sale (POS)</h2>
+      <p>Record sales transactions and build your cart.</p>
+      <form id="posForm">
+        <label for="item">Item:</label><br>
+        <input type="text" id="item" name="item"><br>
+        <label for="quantity">Quantity:</label><br>
+        <input type="number" id="quantity" name="quantity" min="1"><br>
+        <label for="price">Price:</label><br>
+        <input type="number" id="price" name="price" step="0.01"><br>
+        <button class="primary" type="submit">Add to Cart</button>
+      </form>
+      <table id="cartTable">
+        <thead>
+          <tr>
+            <th>Item</th><th>Quantity</th><th>Price</th><th>Total</th>
+          </tr>
+        </thead>
+        <tbody>
+        </tbody>
+      </table>
+    </section>
+    <section>
+      <h2>Record Keeping & Finance</h2>
+      <p>Manage your financial records below.</p>
+      <form id="financeForm">
+        <label for="financeDate">Date:</label><br>
+        <input type="date" id="financeDate" name="financeDate"><br>
+        <label for="financeDescription">Description:</label><br>
+        <input type="text" id="financeDescription" name="financeDescription"><br>
+        <label for="financeAmount">Amount:</label><br>
+        <input type="number" id="financeAmount" name="financeAmount" step="0.01"><br>
+        <label for="financeCategory">Category:</label><br>
+        <select id="financeCategory" name="financeCategory">
+          <option value="Sales">Sales</option>
+          <option value="Expense">Expense</option>
+          <option value="Other">Other</option>
+        </select><br>
+        <button class="primary" type="submit">Add Entry</button>
+      </form>
+      <table id="financeTable">
+        <thead>
+          <tr>
+            <th>Date</th><th>Description</th><th>Amount</th><th>Category</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>2025-01-01</td><td>Sample Item</td><td>100.00</td><td>Sales</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section>
+      <h2>Workflows & Tasks</h2>
+      <p>Manage your tasks and workflows below.</p>
+      <form id="taskForm">
+        <label for="taskName">Task Name:</label><br>
+        <input type="text" id="taskName" name="taskName"><br>
+        <label for="deadline">Deadline:</label><br>
+        <input type="date" id="deadline" name="deadline"><br>
+        <button class="primary" type="submit">Add Task</button>
+      </form>
+      <table id="taskTable">
+        <thead>
+          <tr><th>Task</th><th>Deadline</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+    <section>
+      <h2>Marketing Campaigns</h2>
+      <p>Create and track your marketing campaigns below.</p>
+      <form id="campaignForm">
+        <label for="campaignName">Campaign Name:</label><br>
+        <input type="text" id="campaignName" name="campaignName"><br>
+        <label for="channel">Channel:</label><br>
+        <select id="channel" name="channel">
+          <option value="email">Email</option>
+          <option value="social">Social Media</option>
+          <option value="advertising">Advertising</option>
+        </select><br>
+        <button class="primary" type="submit">Create Campaign</button>
+      </form>
+      <table id="campaignTable">
+        <thead>
+          <tr><th>Campaign</th><th>Channel</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+    <section>
+      <h2>Service Menu & Forms</h2>
+      <p>Submit service requests or forms below.</p>
+      <form id="serviceForm">
+        <label for="service">Service Requested:</label><br>
+        <input type="text" id="service" name="service"><br>
+        <label for="details">Details:</label><br>
+        <textarea id="details" name="details" rows="4" cols="40"></textarea><br>
+        <button class="primary" type="submit">Submit</button>
+      </form>
+      <table id="serviceTable">
+        <thead>
+          <tr><th>Service</th><th>Details</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+    <section>
+      <h2>Tax Tools</h2>
+      <p>Estimate your taxes using the form below.</p>
+      <form id="taxForm">
+        <label for="income">Income:</label><br>
+        <input type="number" id="income" name="income" step="0.01"><br>
+        <label for="expenses">Expenses:</label><br>
+        <input type="number" id="expenses" name="expenses" step="0.01"><br>
+        <button class="primary" type="submit">Estimate Taxes</button>
+      </form>
+      <p id="taxOutput"></p>
+    </section>
+
+    <!-- Quote & Document Management -->
+    <section>
+      <h2>Quote & Document Management</h2>
+      <p>Create quotes and manage associated documents.</p>
+      <form id="quoteForm">
+        <label for="quoteItem">Item:</label><br>
+        <input type="text" id="quoteItem" name="quoteItem"><br>
+        <label for="quoteQuantity">Quantity:</label><br>
+        <input type="number" id="quoteQuantity" name="quoteQuantity" min="1"><br>
+        <label for="quotePrice">Unit Price:</label><br>
+        <input type="number" id="quotePrice" name="quotePrice" step="0.01"><br>
+        <label for="quoteAttachment">Attachment (filename):</label><br>
+        <input type="text" id="quoteAttachment" name="quoteAttachment"><br>
+        <button class="primary" type="submit">Add Quote</button>
+      </form>
+      <table id="quoteTable">
+        <thead>
+          <tr><th>Item</th><th>Qty</th><th>Price</th><th>Total</th><th>Attachment</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <!-- Inventory Management -->
+    <section>
+      <h2>Inventory Management</h2>
+      <p>Track your inventory and reorder thresholds.</p>
+      <form id="inventoryForm">
+        <label for="inventoryItem">Item:</label><br>
+        <input type="text" id="inventoryItem" name="inventoryItem"><br>
+        <label for="inventoryQuantity">Quantity:</label><br>
+        <input type="number" id="inventoryQuantity" name="inventoryQuantity" min="0"><br>
+        <label for="reorderThreshold">Reorder Threshold:</label><br>
+        <input type="number" id="reorderThreshold" name="reorderThreshold" min="0"><br>
+        <button class="primary" type="submit">Add Inventory Item</button>
+      </form>
+      <table id="inventoryTable">
+        <thead>
+          <tr><th>Item</th><th>Quantity</th><th>Reorder Threshold</th><th>Status</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <!-- Customer Service Tickets -->
+    <section>
+      <h2>Customer Service & Tickets</h2>
+      <p>Create tickets for support requests.</p>
+      <form id="ticketForm">
+        <label for="ticketSubject">Subject:</label><br>
+        <input type="text" id="ticketSubject" name="ticketSubject"><br>
+        <label for="ticketDescription">Description:</label><br>
+        <textarea id="ticketDescription" name="ticketDescription" rows="3" cols="40"></textarea><br>
+        <button class="primary" type="submit">Create Ticket</button>
+      </form>
+      <table id="ticketTable">
+        <thead>
+          <tr><th>Subject</th><th>Description</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+    <section>
+      <h2>Analytics & Summary</h2>
+      <p id="analytics">Summary: 0 contacts, 0 POS items, 0 finance records, 0 tasks, 0 campaigns, 0 service requests, 0 quotes, 0 inventory items, 0 tickets.</p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Cogniveaux. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
